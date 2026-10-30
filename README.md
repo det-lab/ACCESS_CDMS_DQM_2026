@@ -6,6 +6,7 @@ environments, with supporting design notes and the data analysis behind the requ
 * `main.tex` - the allocation request (draft; TODO markers show what to replace with measured values).
 * `notes/design.md` - requirements, Jetstream2 facts, structure, open items.
 * `notes/reference_set.md` - what the DQM catalog holds and the chosen reference series.
+* `notes/prototype_plan.md` - the Explore prototype that produces the measurements for the full request.
 * `notes/datacat_server_plan.md` - plan for private DataCat server instances.
 * `data/` - query results used for the reference set.
 * `scripts/` - the queries, run from the repository root in order `01` to `05`. They use `dqmclient` against

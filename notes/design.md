@@ -47,7 +47,7 @@ or an authenticated proxy, MySQL on localhost, no public buckets. DB dumps are s
 
 ## Sizing
 
-See `main.tex` (Expected resource use) for the tables. Summary: about 140k SU/yr and a 3 TB storage request.
+See `main.tex` (Expected resource use) for the tables. Summary: about 140k SU/yr and a 10 TB storage request.
 Reference data is the open item: it needs real file sizes from DataCat (see `reference_set.md`).
 
 ## Open items

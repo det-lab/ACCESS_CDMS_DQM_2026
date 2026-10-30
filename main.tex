@@ -116,8 +116,8 @@ file dump, so a subset exercises the same code paths as a full series.
 
 We selected series from the DQM catalog and measured their raw file sizes in the data catalog.  Raw file sizes vary from a few MB to 22~GB, with a median of 1.4~GB.
 Covering 80 of the 85 combinations of data type, check and outcome in our sample needs 41 series and about 60~GB of raw data when no series
-exceeds 10~GB; covering all 85 needs 46 series and about 240~GB, because five combinations occur only in large series.  In addition we keep \textbf{one} full-size series (up to about 200~GB)
-for scale and performance tests, which are run only occasionally.  The shared reference share is therefore sized at 0.5~TB.
+exceeds 10~GB; covering all 85 needs 46 series and about 240~GB, because five combinations occur only in large series.  In addition we keep a few full-size series (up to about 200~GB each)
+for scale and performance tests, which are run only occasionally.  The selected series need about 0.25~TB; the shared reference share is sized at 2~TB to hold several full-size series and datasets added later.
 Outputs of processing runs go to each environment's own volume, not to the reference share.  For the 21 selected series that have offline-pipeline output in the data catalog, the processed files total 2.9~GB for 45~GB of raw data (6\%), dominated by one noise file per series of up to 0.4~GB.  A full run over the selected set therefore produces on the order of 10~GB of output.  Output sizes of the local processing steps themselves (TODO) will be measured in the prototype.  The processing container is about 7~GB.
 
 \subsection{Expected resource use}
@@ -155,26 +155,27 @@ values measured during a prototype on an Explore allocation.
 \toprule
 Item & Size \\
 \midrule
-Reference data (shared, read-only), including one full-size series & 0.5 TB \\
-Developer data volumes (5 $\times$ 250 GB, extendable) & 1.25 TB \\
+Reference data (shared, read-only): selected test series (${\sim}$0.25 TB) plus several full-size series and room for new test datasets & 2 TB \\
+Developer data volumes (5 $\times$ 1 TB, extendable) & 5 TB \\
 Developer databases and golden database snapshot (6 $\times$ ${\sim}$50 GB) & 0.3 TB \\
-Test results and logs & 0.1 TB \\
-Catalog databases and transfer-test scratch space & 0.2 TB \\
+Test results and logs & 0.2 TB \\
+Catalog databases and transfer-test scratch space & 0.5 TB \\
 \midrule
-Subtotal & ${\sim}$2.4 TB \\
-\textbf{Request (with headroom)} & \textbf{3 TB} \\
+Subtotal & ${\sim}$8 TB \\
+\textbf{Request (with headroom)} & \textbf{10 TB} \\
 \bottomrule
 \end{tabular}
 \end{center}
 
-This exceeds the 1~TB default storage per allocation, so we request the additional storage through the Indiana Jetstream2 Storage resource.
+This exceeds the 1~TB default storage per allocation, so we request a 10~TB storage allocation (10,000 ACCESS credits at 1 credit per GB) through the Indiana Jetstream2 Storage resource.  Compute is requested at 1 credit per SU.
 Volumes can be extended but not shrunk, so we start them small.
 
 \section{Justification of the Allocation}
 
 Compute is sized on a manually initiated test cadence and a small development team, not on continuous operation, and the on-demand test environment
-is deleted after each run.  Storage dominates the footprint because individual series can reach 200~GB; the reference set
-therefore keeps only the files needed to exercise each data type, plus one large series for scale testing.
+is deleted after each run.  Storage dominates the footprint because individual series can reach 200~GB; we do not mirror the data catalog.  The reference set
+keeps only the files needed to exercise each data type, plus several large series for scale testing, and the
+remaining space lets each developer and the test team add datasets for new failure modes and new data types.
 
 \section{Resource Appropriateness}
 
