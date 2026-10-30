@@ -1,0 +1,200 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+\usepackage{comment}
+\usepackage{parskip}
+\usepackage{booktabs}
+\usepackage{hyperref}
+
+\title{Reproducible Test and Development Environments for SuperCDMS Data Acquisition and Data Quality Monitoring}
+\author{Amy Roberts}
+\date{\today}
+
+% DRAFT. Items marked TODO are placeholders to be replaced with measured values
+% (prototype run on an Explore allocation, DataCat size query) before submission.
+
+\begin{document}
+
+\maketitle
+
+\section{Scientific Background}
+
+The requested allocation is supported by ``The SuperCDMS at SNOLAB Operations Program'' NSF award.
+The scientific goal of that award is a search for dark matter with the most sensitive cryogenic
+detectors yet built.  These detectors operate near their noise floor, so the quality of the
+data must be judged continuously while it is taken: a hardware or software fault that goes unnoticed
+for a few days can compromise a large fraction of an exposure.
+
+SuperCDMS therefore runs a data acquisition (DAQ) system based on MIDAS, and a Data Quality
+Monitoring (DQM) system that stores run metadata in a MySQL database, serves a web display,
+processes data as it arrives (noise spectra, event summaries, automated quality ``deciders''),
+and flags problems to the shift crew.  This software must be changed while the experiment is running,
+and a change that has not been exercised against realistic data can hide a fault in exactly the
+system that is meant to catch faults.
+
+\section{Research Objectives}
+
+This request provides the test and development environment for the DAQ and DQM software.  It does
+not fund new physics analysis directly; it protects the quality of the data on which the
+analysis depends.  The objectives are:
+
+\begin{enumerate}
+  \item \textbf{Rigorous, repeatable testing.}  For any chosen revision of the DAQ and DQM code, build a clean
+  environment, run the full chain (simulated detector readout $\rightarrow$ DAQ $\rightarrow$ database
+  $\rightarrow$ web display $\rightarrow$ processing $\rightarrow$ quality deciders) against a fixed
+  reference data set, and record the results.  The reference set covers every data type the
+  experiment records (low-background, calibration sources, random triggers, noise, laser, neutron beam,
+  I--V and dI/dV characterization, and so on).
+  \item \textbf{Individual development environments.}  Give each of the (at most five) developers a persistent,
+  private machine with their own database and their own data, so that development work does not
+  disturb other developers or the shared reference data.
+  \item \textbf{Reduce risk to the operating experiment.}  Today, changes are tried on machines that
+  are close to, or part of, the production system.  A dedicated off-site environment removes that coupling.
+  \item \textbf{Test data registration, search and transfer against private data catalogs.}  SuperCDMS
+  registers and locates its data with the SLAC DataCat catalog, and moves files between sites.  Testing the
+  client tools (registration, search, fetch and transfer) against the production catalog is risky,
+  and the production catalog requires institutional single sign-on.  We will run private,
+  non-public instances of the open-source DataCat server (with its client library unchanged) so that these workflows can
+  be exercised on the same reference data as the rest of the chain.
+\end{enumerate}
+
+\section{Resource Usage Plan}
+
+\subsection{Methods}
+
+\paragraph{Virtual machines, not a container cluster.}
+The DAQ and DQM are long-running services (the MIDAS DAQ, a MySQL 8 database, a web server, a
+processing scheduler and an HTCondor pool), not interactive notebooks.  The DAQ's software stack (MIDAS, ROOT and
+SuperCDMS-specific libraries) is large, and the processing steps run inside an Apptainer container.  We will
+use ordinary Jetstream2 virtual machines created from a common, scripted base image that contains ROOT, the MIDAS build
+dependencies, Apptainer, MySQL 8 and the SuperCDMS processing container.  The simulated
+detector electronics that ship with the DAQ allow the whole chain to run without hardware.
+
+\paragraph{Test environment: created on demand, deleted afterwards.}
+A test run is started manually and is pinned to specific revisions of the DAQ and DQM code.  A launch script
+creates a virtual machine from the base image, checks out the requested revisions, creates the database volume
+from a stored golden snapshot, mounts the reference data read-only, runs the test sequence, copies results and
+logs to a small persistent results volume, and shelves or deletes the machine.  Compute is
+therefore charged only while a test is actually running.  Not every change requires every stage; a web-page change
+needs only the database and web display, whereas a change to the plot-generation workflow requires processing.
+
+\paragraph{Development environments.}
+Each developer has one virtual machine from the same base image, with a private MySQL 8
+database on a private volume and a private data volume for data they produce with the simulated DAQ.
+The shared reference data is mounted read-only.  Machines are shelved when not in use, which stops
+compute charges and preserves disk state.  Services are configured to start automatically on unshelving.
+
+\paragraph{Storage.}
+\begin{itemize}
+  \item Reference data: a shared Manila share, mounted read-only on all machines.
+  \item Databases and developer data: Cinder volumes, one per developer (attached to one machine at a time) and one golden
+  database snapshot for tests.  The database data directory is kept on a volume and not on the shared file system.
+  \item Test results: a small persistent volume.
+\end{itemize}
+
+\paragraph{Private data catalog instances.}
+The open-source DataCat server (REST service with a MySQL~8 datastore, run in Tomcat) is deployed from the same
+scripted base image.  The test environment runs one instance on its existing database machine, and each
+developer machine runs its own in a container, so the catalog adds no separate machines.  The instance is loaded with metadata for the reference
+data set, and the SuperCDMS catalog client is pointed at it through its configuration file.  We will test registration, search, and
+fetch, and file transfer by SSH between two virtual machines and from a private bucket in the Jetstream2 object store, which stands in for the
+Open Storage Network.  Only the server's REST layer is deployed; the SLAC-specific web application and
+authentication are replaced by a small local user-lookup component.  This part of the plan depends on
+agreement with the DataCat maintainers about server version, schema and a metadata export, and the
+remainder of the plan does not depend on it.
+
+\paragraph{Access and data protection.}
+Machines accept SSH with keys only, from an allow-listed set of addresses.  Web displays are reached through
+SSH tunnels or an authenticated proxy.  No ports are published to the open internet, and no storage buckets
+are public.  Because the database dump we use for realistic testing contains user and contact information, it is scrubbed before use.
+
+\subsection{Reference data set}
+
+The reference set contains a few data files for each data type that the experiment has recorded, chosen so that
+every automated data-quality outcome (good, bad, or a failed check) seen for that type is represented.
+Ten of the 23 data type codes defined in the DQM database currently have data written to disk.  Processing is by
+file dump, so a subset exercises the same code paths as a full series.
+
+We selected series from the DQM catalog and measured their raw file sizes in the data catalog.  Raw file sizes vary from a few MB to 22~GB, with a median of 1.4~GB.
+Covering 80 of the 85 combinations of data type, check and outcome in our sample needs 41 series and about 60~GB of raw data when no series
+exceeds 10~GB; covering all 85 needs 46 series and about 240~GB, because five combinations occur only in large series.  In addition we keep \textbf{one} full-size series (up to about 200~GB)
+for scale and performance tests, which are run only occasionally.  The shared reference share is therefore sized at 0.5~TB.
+Outputs of processing runs go to each environment's own volume, not to the reference share.  For the 21 selected series that have offline-pipeline output in the data catalog, the processed files total 2.9~GB for 45~GB of raw data (6\%), dominated by one noise file per series of up to 0.4~GB.  A full run over the selected set therefore produces on the order of 10~GB of output.  Output sizes of the local processing steps themselves (TODO) will be measured in the prototype.  The processing container is about 7~GB.
+
+\subsection{Expected resource use}
+\label{sec:resource-use}
+
+\paragraph{Jetstream2 CPU.}
+\begin{center}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{p{0.30\textwidth}rrrr}
+\toprule
+Use & Flavor (SU/h) & Hours/month & SU/month & SU/year \\
+\midrule
+Developer VMs (5, ${\sim}$8~h/day, 22~days) & m3.medium (8) & 880 & 7,040 & 84,480 \\
+Test runs (20 per month, 4~h) & m3.large (16) & 80 & 1,280 & 15,360 \\
+Processing-heavy tests (2 per month, 24~h) & m3.large (16) & 48 & 768 & 9,216 \\
+\midrule
+Subtotal & & & & 109,056 \\
+Margin (25\%) & & & & 27,264 \\
+\textbf{Request} & & & & \textbf{${\sim}$140,000} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The private catalog instances run on these same machines, so they add no compute line.  Transfer tests use two small
+virtual machines (2~SU/h each) for a few hours per test, on the order of 30~SU per month, which is
+within the margin.
+
+The usage assumptions (number of tests, hours per test, developer hours) are estimates.  TODO: replace with
+values measured during a prototype on an Explore allocation.
+
+\paragraph{Jetstream2 Storage.}
+\begin{center}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{p{0.7\textwidth}r}
+\toprule
+Item & Size \\
+\midrule
+Reference data (shared, read-only), including one full-size series & 0.5 TB \\
+Developer data volumes (5 $\times$ 250 GB, extendable) & 1.25 TB \\
+Developer databases and golden database snapshot (6 $\times$ ${\sim}$50 GB) & 0.3 TB \\
+Test results and logs & 0.1 TB \\
+Catalog databases and transfer-test scratch space & 0.2 TB \\
+\midrule
+Subtotal & ${\sim}$2.4 TB \\
+\textbf{Request (with headroom)} & \textbf{3 TB} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+This exceeds the 1~TB default storage per allocation, so we request the additional storage through the Indiana Jetstream2 Storage resource.
+Volumes can be extended but not shrunk, so we start them small.
+
+\section{Justification of the Allocation}
+
+Compute is sized on a manually initiated test cadence and a small development team, not on continuous operation, and the on-demand test environment
+is deleted after each run.  Storage dominates the footprint because individual series can reach 200~GB; the reference set
+therefore keeps only the files needed to exercise each data type, plus one large series for scale testing.
+
+\section{Resource Appropriateness}
+
+\begin{itemize}
+  \item Virtual machines with attachable block volumes and a shared network file system match the software, which consists of long-running services
+  that need privileged container execution and a clean, scripted, repeatable environment.
+  \item Shelving provides persistence at no compute cost for developer machines, and the database lives on a volume that survives instance deletion.
+  \item A system with persistent block storage and an on-demand compute model is the cost-effective way to provide environments that are used in bursts.
+\end{itemize}
+
+\section{Access to Other Resources}
+
+% TODO: confirm with collaboration what is available and why it is not sufficient.
+The experiment's production machines cannot be used for destructive or exploratory testing without risk to data taking.
+Individual laptops cannot hold realistic data volumes or provide a shared, persistent, reproducible environment for a multi-institution team.
+TODO: state whether SLAC, TRIUMF, SNOLAB or other collaboration compute could host this and why it is not being used.
+
+\section{Related Allocation and Staffing}
+
+SuperCDMS holds a separate Jetstream2 allocation that hosts a JupyterHub analysis gateway.  This request is for a different purpose and user group (software developers
+and testers), and is kept separate so that usage can be accounted for separately.  The Operations award includes funding for personnel to maintain these cloud deployments.
+
+\end{document}

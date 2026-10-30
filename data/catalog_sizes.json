@@ -1,0 +1,338 @@
+{
+ "24260301_134747": {
+  "fridge_run": 2,
+  "type": "Low Background",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 18453983,
+  "raw_missing_size": 0
+ },
+ "24260907_124627": {
+  "fridge_run": 7,
+  "type": "Ba Calibration",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 7069224385,
+  "raw_missing_size": 0
+ },
+ "24260416_190607": {
+  "fridge_run": 3,
+  "type": "Test runs",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 188854782,
+  "raw_missing_size": 0
+ },
+ "24260725_015443": {
+  "fridge_run": 5,
+  "type": "Laser calibration",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 1242627262,
+  "raw_missing_size": 0
+ },
+ "24260226_083127": {
+  "fridge_run": 2,
+  "type": "Transition Noise",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 1195798594,
+  "raw_missing_size": 0
+ },
+ "24260420_091743": {
+  "fridge_run": 3,
+  "type": "Cf Neutron Calibration",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 58924630,
+  "raw_missing_size": 0
+ },
+ "24260910_200138": {
+  "fridge_run": 7,
+  "type": "Normal TES Noise",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 4074569096,
+  "raw_missing_size": 0
+ },
+ "24260516_005404": {
+  "fridge_run": 4,
+  "type": "Random Triggers",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 365273000,
+  "raw_missing_size": 0
+ },
+ "24260221_110808": {
+  "fridge_run": 2,
+  "type": "60 Co Calibration",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 88050619,
+  "raw_missing_size": 0
+ },
+ "24260707_133105": {
+  "fridge_run": 5,
+  "type": "Superconducting TES Noise",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 1417154229,
+  "raw_missing_size": 0
+ },
+ "24260901_195124": {
+  "fridge_run": 7,
+  "type": "Transition Noise",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 5803925111,
+  "raw_missing_size": 0
+ },
+ "24260921_165155": {
+  "fridge_run": 7,
+  "type": "Low Background",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 5346259713,
+  "raw_missing_size": 0
+ },
+ "24260415_222651": {
+  "fridge_run": 3,
+  "type": "Transition Noise",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 298768760,
+  "raw_missing_size": 0
+ },
+ "24260910_201933": {
+  "fridge_run": 7,
+  "type": "Superconducting TES Noise",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 1046366631,
+  "raw_missing_size": 0
+ },
+ "24260529_154220": {
+  "fridge_run": 4,
+  "type": "Ba Calibration",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 5878310732,
+  "raw_missing_size": 0
+ },
+ "24251120_181407": {
+  "fridge_run": 0,
+  "type": "Test runs",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 241319696,
+  "raw_missing_size": 0
+ },
+ "24260909_221737": {
+  "fridge_run": 7,
+  "type": "Test runs",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 3263468175,
+  "raw_missing_size": 0
+ },
+ "24260923_123208": {
+  "fridge_run": 7,
+  "type": "Normal TES Noise",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 2097339621,
+  "raw_missing_size": 0
+ },
+ "24260419_224655": {
+  "fridge_run": 3,
+  "type": "Cf Neutron Calibration",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 343990528,
+  "raw_missing_size": 0
+ },
+ "24260913_012021": {
+  "fridge_run": 7,
+  "type": "Cf Neutron Calibration",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 1366616252,
+  "raw_missing_size": 0
+ },
+ "24260627_164044": {
+  "fridge_run": 4,
+  "type": "Random Triggers",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 3797854967,
+  "raw_missing_size": 0
+ },
+ "24260330_104140": {
+  "fridge_run": 3,
+  "type": "Random Triggers",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 7789117169,
+  "raw_missing_size": 0
+ },
+ "24250929_151514": {
+  "fridge_run": 0,
+  "type": "Random Triggers",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 2924418,
+  "raw_missing_size": 0
+ },
+ "24260610_174121": {
+  "fridge_run": 4,
+  "type": "Random Triggers",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 17011147,
+  "raw_missing_size": 0
+ },
+ "24261002_190730": {
+  "fridge_run": 8,
+  "type": "Normal TES Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 8563244842,
+  "raw_missing_size": 0
+ },
+ "24261002_174241": {
+  "fridge_run": 8,
+  "type": "Superconducting TES Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 11122441560,
+  "raw_missing_size": 0
+ },
+ "24260906_115459": {
+  "fridge_run": 7,
+  "type": "Transition Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 19754373065,
+  "raw_missing_size": 0
+ },
+ "24260330_193840": {
+  "fridge_run": 3,
+  "type": "Normal TES Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 2454350527,
+  "raw_missing_size": 0
+ },
+ "24260624_152947": {
+  "fridge_run": 4,
+  "type": "Superconducting TES Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 3639263033,
+  "raw_missing_size": 0
+ },
+ "24260429_212057": {
+  "fridge_run": 3,
+  "type": "Low Background",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 1291665147,
+  "raw_missing_size": 0
+ },
+ "24260613_200815": {
+  "fridge_run": 4,
+  "type": "Cf Neutron Calibration",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 1605455568,
+  "raw_missing_size": 0
+ },
+ "24260330_195058": {
+  "fridge_run": 3,
+  "type": "Superconducting TES Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 2487150007,
+  "raw_missing_size": 0
+ },
+ "24211213_185854": {
+  "fridge_run": 0,
+  "type": "Test runs",
+  "dqm_dumps": 3,
+  "raw_files": 3,
+  "raw_bytes": 274346382,
+  "raw_missing_size": 0
+ },
+ "24260926_133607": {
+  "fridge_run": 7,
+  "type": "Ba Calibration",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 38297755904,
+  "raw_missing_size": 0
+ },
+ "24260920_214905": {
+  "fridge_run": 7,
+  "type": "Laser calibration",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 35933910373,
+  "raw_missing_size": 0
+ },
+ "24260616_174837": {
+  "fridge_run": 4,
+  "type": "Random Triggers",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 2996664919,
+  "raw_missing_size": 0
+ },
+ "24250916_151042": {
+  "fridge_run": 0,
+  "type": "Random Triggers",
+  "dqm_dumps": 5,
+  "raw_files": 5,
+  "raw_bytes": 661725856,
+  "raw_missing_size": 0
+ },
+ "24260615_084642": {
+  "fridge_run": 4,
+  "type": "Cf Neutron Calibration",
+  "dqm_dumps": 6,
+  "raw_files": 6,
+  "raw_bytes": 6889930072,
+  "raw_missing_size": 0
+ },
+ "24260424_125604": {
+  "fridge_run": 3,
+  "type": "Test runs",
+  "dqm_dumps": 8,
+  "raw_files": 8,
+  "raw_bytes": 1771136412,
+  "raw_missing_size": 0
+ },
+ "24260612_031939": {
+  "fridge_run": 4,
+  "type": "Low Background",
+  "dqm_dumps": 16,
+  "raw_files": 16,
+  "raw_bytes": 17996168922,
+  "raw_missing_size": 0
+ },
+ "24260310_112158": {
+  "fridge_run": 2,
+  "type": "Test runs",
+  "dqm_dumps": 18,
+  "raw_files": 18,
+  "raw_bytes": 80344998,
+  "raw_missing_size": 0
+ },
+ "24260617_063934": {
+  "fridge_run": 4,
+  "type": "60 Co Calibration",
+  "dqm_dumps": 25,
+  "raw_files": 25,
+  "raw_bytes": 80498055003,
+  "raw_missing_size": 0
+ }
+}

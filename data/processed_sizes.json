@@ -1,0 +1,458 @@
+{
+ "24250221_150705": {
+  "fridge_run": 0,
+  "type": "Test runs",
+  "raw_bytes": 2242381,
+  "unmerged_bytes": 0,
+  "noise_bytes": 0,
+  "submerged_bytes": 0,
+  "files": 0,
+  "releases": []
+ },
+ "24250929_151514": {
+  "fridge_run": 0,
+  "type": "Random Triggers",
+  "raw_bytes": 2924418,
+  "unmerged_bytes": 0,
+  "noise_bytes": 0,
+  "submerged_bytes": 0,
+  "files": 0,
+  "releases": []
+ },
+ "24260301_134747": {
+  "fridge_run": 2,
+  "type": "Low Background",
+  "raw_bytes": 18453983,
+  "unmerged_bytes": 0,
+  "noise_bytes": 0,
+  "submerged_bytes": 0,
+  "files": 0,
+  "releases": []
+ },
+ "24260829_181652": {
+  "fridge_run": 7,
+  "type": "Transition Noise",
+  "raw_bytes": 29754934,
+  "unmerged_bytes": 0,
+  "noise_bytes": 0,
+  "submerged_bytes": 0,
+  "files": 0,
+  "releases": []
+ },
+ "24260610_174121": {
+  "fridge_run": 4,
+  "type": "Random Triggers",
+  "raw_bytes": 17011147,
+  "unmerged_bytes": 0,
+  "noise_bytes": 0,
+  "submerged_bytes": 0,
+  "files": 0,
+  "releases": []
+ },
+ "24260523_115251": {
+  "fridge_run": 4,
+  "type": "Ba Calibration",
+  "raw_bytes": 46457020,
+  "unmerged_bytes": 0,
+  "noise_bytes": 0,
+  "submerged_bytes": 0,
+  "files": 0,
+  "releases": []
+ },
+ "24260420_091743": {
+  "fridge_run": 3,
+  "type": "Cf Neutron Calibration",
+  "raw_bytes": 58924630,
+  "unmerged_bytes": 0,
+  "noise_bytes": 0,
+  "submerged_bytes": 0,
+  "files": 0,
+  "releases": []
+ },
+ "24251215_140739": {
+  "fridge_run": 0,
+  "type": "Test runs",
+  "raw_bytes": 24171090,
+  "unmerged_bytes": 0,
+  "noise_bytes": 0,
+  "submerged_bytes": 0,
+  "files": 0,
+  "releases": []
+ },
+ "24260412_095442": {
+  "fridge_run": 3,
+  "type": "Transition Noise",
+  "raw_bytes": 37297542,
+  "unmerged_bytes": 0,
+  "noise_bytes": 54354284,
+  "submerged_bytes": 0,
+  "files": 1,
+  "releases": [
+   "Prompt_V07-00_C0.4.2"
+  ]
+ },
+ "24260709_152123": {
+  "fridge_run": 5,
+  "type": "Normal TES Noise",
+  "raw_bytes": 63094722,
+  "unmerged_bytes": 600494,
+  "noise_bytes": 26065087,
+  "submerged_bytes": 600062,
+  "files": 3,
+  "releases": [
+   "Prompt_V07-02_C0.4.5"
+  ]
+ },
+ "24260221_110808": {
+  "fridge_run": 2,
+  "type": "60 Co Calibration",
+  "raw_bytes": 88050619,
+  "unmerged_bytes": 0,
+  "noise_bytes": 0,
+  "submerged_bytes": 0,
+  "files": 0,
+  "releases": []
+ },
+ "24260310_112158": {
+  "fridge_run": 2,
+  "type": "Test runs",
+  "raw_bytes": 80344998,
+  "unmerged_bytes": 0,
+  "noise_bytes": 0,
+  "submerged_bytes": 0,
+  "files": 0,
+  "releases": []
+ },
+ "24250630_152016": {
+  "fridge_run": 0,
+  "type": "Random Triggers",
+  "raw_bytes": 42765031,
+  "unmerged_bytes": 0,
+  "noise_bytes": 0,
+  "submerged_bytes": 0,
+  "files": 0,
+  "releases": []
+ },
+ "24260707_144352": {
+  "fridge_run": 5,
+  "type": "Superconducting TES Noise",
+  "raw_bytes": 316139105,
+  "unmerged_bytes": 0,
+  "noise_bytes": 223527103,
+  "submerged_bytes": 0,
+  "files": 1,
+  "releases": [
+   "Prompt_V07-02_C0.4.5"
+  ]
+ },
+ "24211213_185854": {
+  "fridge_run": 0,
+  "type": "Test runs",
+  "raw_bytes": 274346382,
+  "unmerged_bytes": 0,
+  "noise_bytes": 0,
+  "submerged_bytes": 0,
+  "files": 0,
+  "releases": []
+ },
+ "24261002_225210": {
+  "fridge_run": 8,
+  "type": "Normal TES Noise",
+  "raw_bytes": 176336025,
+  "unmerged_bytes": 0,
+  "noise_bytes": 0,
+  "submerged_bytes": 0,
+  "files": 0,
+  "releases": []
+ },
+ "24260725_015443": {
+  "fridge_run": 5,
+  "type": "Laser calibration",
+  "raw_bytes": 1242627262,
+  "unmerged_bytes": 0,
+  "noise_bytes": 0,
+  "submerged_bytes": 0,
+  "files": 0,
+  "releases": []
+ },
+ "24260923_061054": {
+  "fridge_run": 7,
+  "type": "Low Background",
+  "raw_bytes": 237128456,
+  "unmerged_bytes": 1082430,
+  "noise_bytes": 47109648,
+  "submerged_bytes": 1081202,
+  "files": 3,
+  "releases": [
+   "Prompt_V07-04_C0.4.6"
+  ]
+ },
+ "24260517_002020": {
+  "fridge_run": 4,
+  "type": "Ba Calibration",
+  "raw_bytes": 276150342,
+  "unmerged_bytes": 0,
+  "noise_bytes": 0,
+  "submerged_bytes": 0,
+  "files": 0,
+  "releases": []
+ },
+ "24260420_061543": {
+  "fridge_run": 3,
+  "type": "Cf Neutron Calibration",
+  "raw_bytes": 339238232,
+  "unmerged_bytes": 1889348,
+  "noise_bytes": 184782326,
+  "submerged_bytes": 1884649,
+  "files": 4,
+  "releases": [
+   "Prompt_V07-00_C0.4.2",
+   "Prompt_V07-01_C0.4.3"
+  ]
+ },
+ "24260512_094752": {
+  "fridge_run": 3,
+  "type": "Random Triggers",
+  "raw_bytes": 459976254,
+  "unmerged_bytes": 0,
+  "noise_bytes": 0,
+  "submerged_bytes": 0,
+  "files": 0,
+  "releases": []
+ },
+ "24260913_014421": {
+  "fridge_run": 7,
+  "type": "Cf Neutron Calibration",
+  "raw_bytes": 506382262,
+  "unmerged_bytes": 1394237,
+  "noise_bytes": 132336593,
+  "submerged_bytes": 1392043,
+  "files": 3,
+  "releases": [
+   "Prompt_V07-04_C0.4.6"
+  ]
+ },
+ "24260423_054254": {
+  "fridge_run": 3,
+  "type": "Low Background",
+  "raw_bytes": 637933543,
+  "unmerged_bytes": 2469529,
+  "noise_bytes": 158069561,
+  "submerged_bytes": 2466970,
+  "files": 4,
+  "releases": [
+   "Prompt_V07-00_C0.4.2",
+   "Prompt_V07-01_C0.4.3"
+  ]
+ },
+ "24250916_151042": {
+  "fridge_run": 0,
+  "type": "Random Triggers",
+  "raw_bytes": 661725856,
+  "unmerged_bytes": 0,
+  "noise_bytes": 0,
+  "submerged_bytes": 0,
+  "files": 0,
+  "releases": []
+ },
+ "24260517_002220": {
+  "fridge_run": 4,
+  "type": "Ba Calibration",
+  "raw_bytes": 882427243,
+  "unmerged_bytes": 0,
+  "noise_bytes": 0,
+  "submerged_bytes": 0,
+  "files": 0,
+  "releases": []
+ },
+ "24260923_152321": {
+  "fridge_run": 7,
+  "type": "Normal TES Noise",
+  "raw_bytes": 1125151344,
+  "unmerged_bytes": 4430567,
+  "noise_bytes": 26300678,
+  "submerged_bytes": 3993517,
+  "files": 4,
+  "releases": [
+   "Prompt_V07-04_C0.4.6"
+  ]
+ },
+ "24260226_083127": {
+  "fridge_run": 2,
+  "type": "Transition Noise",
+  "raw_bytes": 1195798594,
+  "unmerged_bytes": 0,
+  "noise_bytes": 388559441,
+  "submerged_bytes": 0,
+  "files": 2,
+  "releases": [
+   "Prompt_V06-03_C0.4.1dirty",
+   "Prompt_V06-03_C0.4.2"
+  ]
+ },
+ "24260330_193840": {
+  "fridge_run": 3,
+  "type": "Normal TES Noise",
+  "raw_bytes": 2454350527,
+  "unmerged_bytes": 11634538,
+  "noise_bytes": 159347334,
+  "submerged_bytes": 9778567,
+  "files": 4,
+  "releases": [
+   "Prompt_V07-00_C0.4.2"
+  ]
+ },
+ "24260330_195058": {
+  "fridge_run": 3,
+  "type": "Superconducting TES Noise",
+  "raw_bytes": 2487150007,
+  "unmerged_bytes": 11525286,
+  "noise_bytes": 159565305,
+  "submerged_bytes": 9666699,
+  "files": 4,
+  "releases": [
+   "Prompt_V07-00_C0.4.2"
+  ]
+ },
+ "24260429_212057": {
+  "fridge_run": 3,
+  "type": "Low Background",
+  "raw_bytes": 1291665147,
+  "unmerged_bytes": 4168704,
+  "noise_bytes": 28261000,
+  "submerged_bytes": 3895210,
+  "files": 4,
+  "releases": [
+   "Prompt_V07-01_C0.4.3"
+  ]
+ },
+ "24260613_200815": {
+  "fridge_run": 4,
+  "type": "Cf Neutron Calibration",
+  "raw_bytes": 1605455568,
+  "unmerged_bytes": 9780778,
+  "noise_bytes": 107130077,
+  "submerged_bytes": 8327325,
+  "files": 4,
+  "releases": [
+   "Prompt_V07-02_C0.4.5"
+  ]
+ },
+ "24260221_115138": {
+  "fridge_run": 2,
+  "type": "Random Triggers",
+  "raw_bytes": 2352868212,
+  "unmerged_bytes": 29503570,
+  "noise_bytes": 53633822,
+  "submerged_bytes": 28083387,
+  "files": 10,
+  "releases": [
+   "Prompt_V06-03_C0.4.1dirty",
+   "Prompt_V06-03_C0.4.2"
+  ]
+ },
+ "24260518_201704": {
+  "fridge_run": 4,
+  "type": "Transition Noise",
+  "raw_bytes": 2708750744,
+  "unmerged_bytes": 8734422,
+  "noise_bytes": 49028484,
+  "submerged_bytes": 7597372,
+  "files": 6,
+  "releases": [
+   "Prompt_V07-01_C0.4.3"
+  ]
+ },
+ "24260616_174837": {
+  "fridge_run": 4,
+  "type": "Random Triggers",
+  "raw_bytes": 2996664919,
+  "unmerged_bytes": 6830203,
+  "noise_bytes": 26345630,
+  "submerged_bytes": 5567715,
+  "files": 6,
+  "releases": [
+   "Prompt_V07-02_C0.4.5"
+  ]
+ },
+ "24260909_221737": {
+  "fridge_run": 7,
+  "type": "Test runs",
+  "raw_bytes": 3263468175,
+  "unmerged_bytes": 0,
+  "noise_bytes": 0,
+  "submerged_bytes": 0,
+  "files": 0,
+  "releases": []
+ },
+ "24260624_152947": {
+  "fridge_run": 4,
+  "type": "Superconducting TES Noise",
+  "raw_bytes": 3639263033,
+  "unmerged_bytes": 6126970,
+  "noise_bytes": 108792645,
+  "submerged_bytes": 5516205,
+  "files": 4,
+  "releases": [
+   "Prompt_V07-02_C0.4.5"
+  ]
+ },
+ "24260627_164044": {
+  "fridge_run": 4,
+  "type": "Random Triggers",
+  "raw_bytes": 3797854967,
+  "unmerged_bytes": 8913142,
+  "noise_bytes": 73554721,
+  "submerged_bytes": 8910888,
+  "files": 3,
+  "releases": [
+   "Prompt_V07-02_C0.4.5"
+  ]
+ },
+ "24260519_140654": {
+  "fridge_run": 4,
+  "type": "Transition Noise",
+  "raw_bytes": 4602650332,
+  "unmerged_bytes": 16656838,
+  "noise_bytes": 194442122,
+  "submerged_bytes": 15529961,
+  "files": 4,
+  "releases": [
+   "Prompt_V07-01_C0.4.3"
+  ]
+ },
+ "24260529_154220": {
+  "fridge_run": 4,
+  "type": "Ba Calibration",
+  "raw_bytes": 5878310732,
+  "unmerged_bytes": 28609746,
+  "noise_bytes": 213570271,
+  "submerged_bytes": 25668996,
+  "files": 4,
+  "releases": [
+   "Prompt_V07-01_C0.4.3"
+  ]
+ },
+ "24260615_084642": {
+  "fridge_run": 4,
+  "type": "Cf Neutron Calibration",
+  "raw_bytes": 6889930072,
+  "unmerged_bytes": 36944952,
+  "noise_bytes": 107208075,
+  "submerged_bytes": 29296285,
+  "files": 8,
+  "releases": [
+   "Prompt_V07-02_C0.4.5"
+  ]
+ },
+ "24260907_124627": {
+  "fridge_run": 7,
+  "type": "Ba Calibration",
+  "raw_bytes": 7069224385,
+  "unmerged_bytes": 0,
+  "noise_bytes": 0,
+  "submerged_bytes": 0,
+  "files": 0,
+  "releases": []
+ }
+}

@@ -1,0 +1,2112 @@
+{
+ "24260616_074337": {
+  "fridge_run": 4,
+  "type": "Low Background",
+  "dqm_dumps": 6,
+  "raw_files": 6,
+  "raw_bytes": 21751218487,
+  "raw_missing_size": 0
+ },
+ "24260421_220948": {
+  "fridge_run": 3,
+  "type": "Low Background",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 811011074,
+  "raw_missing_size": 0
+ },
+ "24260422_180020": {
+  "fridge_run": 3,
+  "type": "Low Background",
+  "dqm_dumps": 1,
+  "raw_error": "'NoneType' object is not iterable"
+ },
+ "24260423_203951": {
+  "fridge_run": 3,
+  "type": "Low Background",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 1517032759,
+  "raw_missing_size": 0
+ },
+ "24260423_054254": {
+  "fridge_run": 3,
+  "type": "Low Background",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 637933543,
+  "raw_missing_size": 0
+ },
+ "24260617_175233": {
+  "fridge_run": 4,
+  "type": "Low Background",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 3911730125,
+  "raw_missing_size": 0
+ },
+ "24260417_085848": {
+  "fridge_run": 3,
+  "type": "Low Background",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 224506122,
+  "raw_missing_size": 0
+ },
+ "24260829_212743": {
+  "fridge_run": 7,
+  "type": "Laser calibration",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 35780459507,
+  "raw_missing_size": 0
+ },
+ "24260830_022024": {
+  "fridge_run": 7,
+  "type": "Laser calibration",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 35653436367,
+  "raw_missing_size": 0
+ },
+ "24261006_052047": {
+  "fridge_run": 8,
+  "type": "Laser calibration",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 27772999982,
+  "raw_missing_size": 0
+ },
+ "24261004_230007": {
+  "fridge_run": 8,
+  "type": "Laser calibration",
+  "dqm_dumps": 4,
+  "raw_error": "'NoneType' object is not iterable"
+ },
+ "24261006_031036": {
+  "fridge_run": 8,
+  "type": "Laser calibration",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 27785392274,
+  "raw_missing_size": 0
+ },
+ "24261005_225012": {
+  "fridge_run": 8,
+  "type": "Laser calibration",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 27816039004,
+  "raw_missing_size": 0
+ },
+ "24261005_011011": {
+  "fridge_run": 8,
+  "type": "Laser calibration",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 27579337636,
+  "raw_missing_size": 0
+ },
+ "24260829_032516": {
+  "fridge_run": 7,
+  "type": "Laser calibration",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 35329495440,
+  "raw_missing_size": 0
+ },
+ "24260830_201823": {
+  "fridge_run": 7,
+  "type": "Laser calibration",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 35102243157,
+  "raw_missing_size": 0
+ },
+ "24261005_074033": {
+  "fridge_run": 8,
+  "type": "Laser calibration",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 27508459267,
+  "raw_missing_size": 0
+ },
+ "24260830_071513": {
+  "fridge_run": 7,
+  "type": "Laser calibration",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 35875523387,
+  "raw_missing_size": 0
+ },
+ "24260830_043105": {
+  "fridge_run": 7,
+  "type": "Laser calibration",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 36155771100,
+  "raw_missing_size": 0
+ },
+ "24261005_032017": {
+  "fridge_run": 8,
+  "type": "Laser calibration",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 27507596628,
+  "raw_missing_size": 0
+ },
+ "24261006_010026": {
+  "fridge_run": 8,
+  "type": "Laser calibration",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 27930301759,
+  "raw_missing_size": 0
+ },
+ "24260829_175529": {
+  "fridge_run": 7,
+  "type": "Transition Noise",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 1572155325,
+  "raw_missing_size": 0
+ },
+ "24260829_181652": {
+  "fridge_run": 7,
+  "type": "Transition Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 29754934,
+  "raw_missing_size": 0
+ },
+ "24260903_204833": {
+  "fridge_run": 7,
+  "type": "Transition Noise",
+  "dqm_dumps": 7,
+  "raw_files": 7,
+  "raw_bytes": 22183479298,
+  "raw_missing_size": 0
+ },
+ "24260909_150958": {
+  "fridge_run": 7,
+  "type": "Transition Noise",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 348107277,
+  "raw_missing_size": 0
+ },
+ "24260922_150910": {
+  "fridge_run": 7,
+  "type": "Transition Noise",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 109541703,
+  "raw_missing_size": 0
+ },
+ "24260909_163750": {
+  "fridge_run": 7,
+  "type": "Transition Noise",
+  "dqm_dumps": 1,
+  "raw_error": "'NoneType' object is not iterable"
+ },
+ "24260909_113414": {
+  "fridge_run": 7,
+  "type": "Transition Noise",
+  "dqm_dumps": 3,
+  "raw_files": 3,
+  "raw_bytes": 15917821594,
+  "raw_missing_size": 0
+ },
+ "24260916_133340": {
+  "fridge_run": 7,
+  "type": "Transition Noise",
+  "dqm_dumps": 1,
+  "raw_error": "'NoneType' object is not iterable"
+ },
+ "24260909_163228": {
+  "fridge_run": 7,
+  "type": "Transition Noise",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 291578888,
+  "raw_missing_size": 0
+ },
+ "24260909_162818": {
+  "fridge_run": 7,
+  "type": "Transition Noise",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 353114706,
+  "raw_missing_size": 0
+ },
+ "24260909_165115": {
+  "fridge_run": 7,
+  "type": "Transition Noise",
+  "dqm_dumps": 1,
+  "raw_error": "'NoneType' object is not iterable"
+ },
+ "24261005_093509": {
+  "fridge_run": 8,
+  "type": "Transition Noise",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 8500510330,
+  "raw_missing_size": 0
+ },
+ "24260827_142755": {
+  "fridge_run": 7,
+  "type": "Transition Noise",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 40974568503,
+  "raw_missing_size": 0
+ },
+ "24260922_120329": {
+  "fridge_run": 7,
+  "type": "Transition Noise",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 2307158841,
+  "raw_missing_size": 0
+ },
+ "24260830_074155": {
+  "fridge_run": 7,
+  "type": "Transition Noise",
+  "dqm_dumps": 5,
+  "raw_files": 5,
+  "raw_bytes": 38595818225,
+  "raw_missing_size": 0
+ },
+ "24261003_204551": {
+  "fridge_run": 8,
+  "type": "Transition Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 1952852844,
+  "raw_missing_size": 0
+ },
+ "24260829_182852": {
+  "fridge_run": 7,
+  "type": "Transition Noise",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 29284948610,
+  "raw_missing_size": 0
+ },
+ "24260616_105735": {
+  "fridge_run": 4,
+  "type": "Transition Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 1879590835,
+  "raw_missing_size": 0
+ },
+ "24261003_194438": {
+  "fridge_run": 8,
+  "type": "Transition Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 2290622131,
+  "raw_missing_size": 0
+ },
+ "24261003_192159": {
+  "fridge_run": 8,
+  "type": "Transition Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 935578892,
+  "raw_missing_size": 0
+ },
+ "24260829_215429": {
+  "fridge_run": 7,
+  "type": "Transition Noise",
+  "dqm_dumps": 5,
+  "raw_files": 5,
+  "raw_bytes": 39027542680,
+  "raw_missing_size": 0
+ },
+ "24260616_124436": {
+  "fridge_run": 4,
+  "type": "Transition Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 1395498665,
+  "raw_missing_size": 0
+ },
+ "24260412_095442": {
+  "fridge_run": 3,
+  "type": "Transition Noise",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 37297542,
+  "raw_missing_size": 0
+ },
+ "24260923_015736": {
+  "fridge_run": 7,
+  "type": "Low Background",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 656077039,
+  "raw_missing_size": 0
+ },
+ "24260923_061054": {
+  "fridge_run": 7,
+  "type": "Low Background",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 237128456,
+  "raw_missing_size": 0
+ },
+ "24260921_171346": {
+  "fridge_run": 7,
+  "type": "Low Background",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 60528739653,
+  "raw_missing_size": 0
+ },
+ "24260809_094621": {
+  "fridge_run": 6,
+  "type": "Low Background",
+  "dqm_dumps": 5,
+  "raw_files": 5,
+  "raw_bytes": 27185366821,
+  "raw_missing_size": 0
+ },
+ "24261004_194221": {
+  "fridge_run": 8,
+  "type": "Low Background",
+  "dqm_dumps": 3,
+  "raw_error": "'NoneType' object is not iterable"
+ },
+ "24260420_101238": {
+  "fridge_run": 3,
+  "type": "Low Background",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 174655745,
+  "raw_missing_size": 0
+ },
+ "24260417_064227": {
+  "fridge_run": 3,
+  "type": "Low Background",
+  "dqm_dumps": 3,
+  "raw_files": 3,
+  "raw_bytes": 2110281352,
+  "raw_missing_size": 0
+ },
+ "24260911_074811": {
+  "fridge_run": 7,
+  "type": "Low Background",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 13882645339,
+  "raw_missing_size": 0
+ },
+ "24260810_200751": {
+  "fridge_run": 6,
+  "type": "Low Background",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 7081930279,
+  "raw_missing_size": 0
+ },
+ "24260516_114312": {
+  "fridge_run": 4,
+  "type": "Low Background",
+  "dqm_dumps": 6,
+  "raw_files": 6,
+  "raw_bytes": 11759656237,
+  "raw_missing_size": 0
+ },
+ "24260917_014352": {
+  "fridge_run": 7,
+  "type": "Low Background",
+  "dqm_dumps": 6,
+  "raw_files": 6,
+  "raw_bytes": 74798101676,
+  "raw_missing_size": 0
+ },
+ "24260420_100048": {
+  "fridge_run": 3,
+  "type": "Low Background",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 489380786,
+  "raw_missing_size": 0
+ },
+ "24261002_201546": {
+  "fridge_run": 8,
+  "type": "Normal TES Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 7227619722,
+  "raw_missing_size": 0
+ },
+ "24261002_183246": {
+  "fridge_run": 8,
+  "type": "Normal TES Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 9711088238,
+  "raw_missing_size": 0
+ },
+ "24260922_114605": {
+  "fridge_run": 7,
+  "type": "Normal TES Noise",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 2105583045,
+  "raw_missing_size": 0
+ },
+ "24260828_102523": {
+  "fridge_run": 7,
+  "type": "Normal TES Noise",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 18087621322,
+  "raw_missing_size": 0
+ },
+ "24260616_132025": {
+  "fridge_run": 4,
+  "type": "Normal TES Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 1600661848,
+  "raw_missing_size": 0
+ },
+ "24261002_225210": {
+  "fridge_run": 8,
+  "type": "Normal TES Noise",
+  "dqm_dumps": 2,
+  "raw_files": 1,
+  "raw_bytes": 176336025,
+  "raw_missing_size": 0
+ },
+ "24260922_151703": {
+  "fridge_run": 7,
+  "type": "Normal TES Noise",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 636647175,
+  "raw_missing_size": 0
+ },
+ "24261003_121246": {
+  "fridge_run": 8,
+  "type": "Normal TES Noise",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 35146695332,
+  "raw_missing_size": 0
+ },
+ "24260908_114718": {
+  "fridge_run": 7,
+  "type": "Normal TES Noise",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 644324807,
+  "raw_missing_size": 0
+ },
+ "24260828_095334": {
+  "fridge_run": 7,
+  "type": "Normal TES Noise",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 18447787289,
+  "raw_missing_size": 0
+ },
+ "24260709_152123": {
+  "fridge_run": 5,
+  "type": "Normal TES Noise",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 63094722,
+  "raw_missing_size": 0
+ },
+ "24261002_203913": {
+  "fridge_run": 8,
+  "type": "Normal TES Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 6897179281,
+  "raw_missing_size": 0
+ },
+ "24260826_134632": {
+  "fridge_run": 7,
+  "type": "Superconducting TES Noise",
+  "dqm_dumps": 3,
+  "raw_files": 3,
+  "raw_bytes": 27798772002,
+  "raw_missing_size": 0
+ },
+ "24260827_134403": {
+  "fridge_run": 7,
+  "type": "Superconducting TES Noise",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 76311153163,
+  "raw_missing_size": 0
+ },
+ "24260908_113801": {
+  "fridge_run": 7,
+  "type": "Superconducting TES Noise",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 760515644,
+  "raw_missing_size": 0
+ },
+ "24260827_130619": {
+  "fridge_run": 7,
+  "type": "Superconducting TES Noise",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 89331141332,
+  "raw_missing_size": 0
+ },
+ "24260707_144352": {
+  "fridge_run": 5,
+  "type": "Superconducting TES Noise",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 316139105,
+  "raw_missing_size": 0
+ },
+ "24260827_211347": {
+  "fridge_run": 7,
+  "type": "Superconducting TES Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 18372558870,
+  "raw_missing_size": 0
+ },
+ "24260624_152603": {
+  "fridge_run": 4,
+  "type": "Superconducting TES Noise",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 641673686,
+  "raw_missing_size": 0
+ },
+ "24260602_231152": {
+  "fridge_run": 4,
+  "type": "Ba Calibration",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 4720852551,
+  "raw_missing_size": 0
+ },
+ "24260529_133125": {
+  "fridge_run": 4,
+  "type": "Ba Calibration",
+  "dqm_dumps": 6,
+  "raw_files": 6,
+  "raw_bytes": 23511743399,
+  "raw_missing_size": 0
+ },
+ "24260606_214258": {
+  "fridge_run": 4,
+  "type": "Ba Calibration",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 4213725860,
+  "raw_missing_size": 0
+ },
+ "24260603_035022": {
+  "fridge_run": 4,
+  "type": "Ba Calibration",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 380089353,
+  "raw_missing_size": 0
+ },
+ "24260523_115251": {
+  "fridge_run": 4,
+  "type": "Ba Calibration",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 46457020,
+  "raw_missing_size": 0
+ },
+ "24260926_022944": {
+  "fridge_run": 7,
+  "type": "Ba Calibration",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 3832998768,
+  "raw_missing_size": 0
+ },
+ "24260812_105450": {
+  "fridge_run": 6,
+  "type": "Ba Calibration",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 9359221599,
+  "raw_missing_size": 0
+ },
+ "24260607_143043": {
+  "fridge_run": 4,
+  "type": "Ba Calibration",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 2170540967,
+  "raw_missing_size": 0
+ },
+ "24260517_002020": {
+  "fridge_run": 4,
+  "type": "Ba Calibration",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 276150342,
+  "raw_missing_size": 0
+ },
+ "24260517_000828": {
+  "fridge_run": 4,
+  "type": "Ba Calibration",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 893039827,
+  "raw_missing_size": 0
+ },
+ "24260517_005948": {
+  "fridge_run": 4,
+  "type": "Ba Calibration",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 1543373287,
+  "raw_missing_size": 0
+ },
+ "24260606_071623": {
+  "fridge_run": 4,
+  "type": "Ba Calibration",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 328448436,
+  "raw_missing_size": 0
+ },
+ "24260605_223658": {
+  "fridge_run": 4,
+  "type": "Ba Calibration",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 4239478376,
+  "raw_missing_size": 0
+ },
+ "24260812_102605": {
+  "fridge_run": 6,
+  "type": "Ba Calibration",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 16115123564,
+  "raw_missing_size": 0
+ },
+ "24260517_002620": {
+  "fridge_run": 4,
+  "type": "Ba Calibration",
+  "dqm_dumps": 6,
+  "raw_files": 6,
+  "raw_bytes": 7357404853,
+  "raw_missing_size": 0
+ },
+ "24260527_224742": {
+  "fridge_run": 4,
+  "type": "Ba Calibration",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 608649128,
+  "raw_missing_size": 0
+ },
+ "24260925_214858": {
+  "fridge_run": 7,
+  "type": "Ba Calibration",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 4255857380,
+  "raw_missing_size": 0
+ },
+ "24260517_002220": {
+  "fridge_run": 4,
+  "type": "Ba Calibration",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 882427243,
+  "raw_missing_size": 0
+ },
+ "24260809_212509": {
+  "fridge_run": 6,
+  "type": "Low Background",
+  "dqm_dumps": 8,
+  "raw_files": 8,
+  "raw_bytes": 41940282282,
+  "raw_missing_size": 0
+ },
+ "24260425_172902": {
+  "fridge_run": 3,
+  "type": "Low Background",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 1762210943,
+  "raw_missing_size": 0
+ },
+ "24260421_112127": {
+  "fridge_run": 3,
+  "type": "Low Background",
+  "dqm_dumps": 6,
+  "raw_files": 6,
+  "raw_bytes": 1436100795,
+  "raw_missing_size": 0
+ },
+ "24260807_110620": {
+  "fridge_run": 6,
+  "type": "Low Background",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 9909240366,
+  "raw_missing_size": 0
+ },
+ "24260309_072142": {
+  "fridge_run": 2,
+  "type": "Low Background",
+  "dqm_dumps": 5,
+  "raw_files": 5,
+  "raw_bytes": 30893757273,
+  "raw_missing_size": 0
+ },
+ "24260724_202758": {
+  "fridge_run": 5,
+  "type": "Low Background",
+  "dqm_dumps": 3,
+  "raw_files": 3,
+  "raw_bytes": 23003733204,
+  "raw_missing_size": 0
+ },
+ "24260924_171807": {
+  "fridge_run": 7,
+  "type": "Test runs",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 408258411,
+  "raw_missing_size": 0
+ },
+ "24260925_174514": {
+  "fridge_run": 7,
+  "type": "Test runs",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 1484779958,
+  "raw_missing_size": 0
+ },
+ "24260708_211634": {
+  "fridge_run": 5,
+  "type": "Test runs",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 40987198,
+  "raw_missing_size": 0
+ },
+ "24251216_100209": {
+  "fridge_run": 0,
+  "type": "Test runs",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 647217932,
+  "raw_missing_size": 0
+ },
+ "24251215_142031": {
+  "fridge_run": 0,
+  "type": "Test runs",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 986946103,
+  "raw_missing_size": 0
+ },
+ "24251120_182741": {
+  "fridge_run": 0,
+  "type": "Test runs",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 1194052388,
+  "raw_missing_size": 0
+ },
+ "24251013_115534": {
+  "fridge_run": 0,
+  "type": "Test runs",
+  "dqm_dumps": 3,
+  "raw_files": 3,
+  "raw_bytes": 276519788,
+  "raw_missing_size": 0
+ },
+ "24260923_211504": {
+  "fridge_run": 7,
+  "type": "Test runs",
+  "dqm_dumps": 1,
+  "raw_error": "'NoneType' object is not iterable"
+ },
+ "24251120_180714": {
+  "fridge_run": 0,
+  "type": "Test runs",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 563174317,
+  "raw_missing_size": 0
+ },
+ "24260924_165637": {
+  "fridge_run": 7,
+  "type": "Test runs",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 366340307,
+  "raw_missing_size": 0
+ },
+ "24260610_113552": {
+  "fridge_run": 4,
+  "type": "Test runs",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 8989291,
+  "raw_missing_size": 0
+ },
+ "24250221_150705": {
+  "fridge_run": 0,
+  "type": "Test runs",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 2242381,
+  "raw_missing_size": 0
+ },
+ "24260228_141954": {
+  "fridge_run": 2,
+  "type": "Transition Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 18749053562,
+  "raw_missing_size": 0
+ },
+ "24260527_192328": {
+  "fridge_run": 4,
+  "type": "Transition Noise",
+  "dqm_dumps": 5,
+  "raw_files": 5,
+  "raw_bytes": 11187956955,
+  "raw_missing_size": 0
+ },
+ "24260901_070258": {
+  "fridge_run": 7,
+  "type": "Transition Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 19368569748,
+  "raw_missing_size": 0
+ },
+ "24260710_113905": {
+  "fridge_run": 5,
+  "type": "Transition Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 918167930,
+  "raw_missing_size": 0
+ },
+ "24260831_124006": {
+  "fridge_run": 7,
+  "type": "Transition Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 13597580790,
+  "raw_missing_size": 0
+ },
+ "24260910_155643": {
+  "fridge_run": 7,
+  "type": "Transition Noise",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 1691088956,
+  "raw_missing_size": 0
+ },
+ "24260412_112933": {
+  "fridge_run": 3,
+  "type": "Transition Noise",
+  "dqm_dumps": 5,
+  "raw_files": 5,
+  "raw_bytes": 5359437729,
+  "raw_missing_size": 0
+ },
+ "24260519_140654": {
+  "fridge_run": 4,
+  "type": "Transition Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 4602650332,
+  "raw_missing_size": 0
+ },
+ "24260411_085927": {
+  "fridge_run": 3,
+  "type": "Transition Noise",
+  "dqm_dumps": 6,
+  "raw_files": 6,
+  "raw_bytes": 3664187980,
+  "raw_missing_size": 0
+ },
+ "24260521_095055": {
+  "fridge_run": 4,
+  "type": "Transition Noise",
+  "dqm_dumps": 6,
+  "raw_error": "'NoneType' object is not iterable"
+ },
+ "24260411_101142": {
+  "fridge_run": 3,
+  "type": "Transition Noise",
+  "dqm_dumps": 8,
+  "raw_files": 8,
+  "raw_bytes": 6351793104,
+  "raw_missing_size": 0
+ },
+ "24260812_034534": {
+  "fridge_run": 6,
+  "type": "Laser calibration",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 48662054652,
+  "raw_missing_size": 0
+ },
+ "24260809_011621": {
+  "fridge_run": 6,
+  "type": "Laser calibration",
+  "dqm_dumps": 4,
+  "raw_error": "'NoneType' object is not iterable"
+ },
+ "24260919_051458": {
+  "fridge_run": 7,
+  "type": "Laser calibration",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 35752554332,
+  "raw_missing_size": 0
+ },
+ "24260808_190217": {
+  "fridge_run": 6,
+  "type": "Laser calibration",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 32135775409,
+  "raw_missing_size": 0
+ },
+ "24260921_085100": {
+  "fridge_run": 7,
+  "type": "Laser calibration",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 36040656582,
+  "raw_missing_size": 0
+ },
+ "24260518_201704": {
+  "fridge_run": 4,
+  "type": "Transition Noise",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 2708750744,
+  "raw_missing_size": 0
+ },
+ "24260518_183801": {
+  "fridge_run": 4,
+  "type": "Transition Noise",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 2796318008,
+  "raw_missing_size": 0
+ },
+ "24260905_014242": {
+  "fridge_run": 7,
+  "type": "Transition Noise",
+  "dqm_dumps": 5,
+  "raw_files": 5,
+  "raw_bytes": 39368477016,
+  "raw_missing_size": 0
+ },
+ "24251218_152130": {
+  "fridge_run": 0,
+  "type": "Test runs",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 2038061083,
+  "raw_missing_size": 0
+ },
+ "24251117_153227": {
+  "fridge_run": 0,
+  "type": "Test runs",
+  "dqm_dumps": 5,
+  "raw_files": 5,
+  "raw_bytes": 1013226337,
+  "raw_missing_size": 0
+ },
+ "24251006_164545": {
+  "fridge_run": 0,
+  "type": "Test runs",
+  "dqm_dumps": 5,
+  "raw_files": 5,
+  "raw_bytes": 637000565,
+  "raw_missing_size": 0
+ },
+ "24251113_103522": {
+  "fridge_run": 0,
+  "type": "Test runs",
+  "dqm_dumps": 5,
+  "raw_files": 5,
+  "raw_bytes": 422933632,
+  "raw_missing_size": 0
+ },
+ "24251216_120805": {
+  "fridge_run": 0,
+  "type": "Test runs",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 1428446077,
+  "raw_missing_size": 0
+ },
+ "24251009_175105": {
+  "fridge_run": 0,
+  "type": "Test runs",
+  "dqm_dumps": 5,
+  "raw_files": 5,
+  "raw_bytes": 616047102,
+  "raw_missing_size": 0
+ },
+ "24251016_163522": {
+  "fridge_run": 0,
+  "type": "Test runs",
+  "dqm_dumps": 6,
+  "raw_files": 6,
+  "raw_bytes": 839024360,
+  "raw_missing_size": 0
+ },
+ "24251001_152447": {
+  "fridge_run": 0,
+  "type": "Test runs",
+  "dqm_dumps": 5,
+  "raw_files": 5,
+  "raw_bytes": 613799369,
+  "raw_missing_size": 0
+ },
+ "24251218_125850": {
+  "fridge_run": 0,
+  "type": "Test runs",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 2146490510,
+  "raw_missing_size": 0
+ },
+ "24251016_144045": {
+  "fridge_run": 0,
+  "type": "Test runs",
+  "dqm_dumps": 8,
+  "raw_files": 8,
+  "raw_bytes": 693800643,
+  "raw_missing_size": 0
+ },
+ "24251113_112709": {
+  "fridge_run": 0,
+  "type": "Test runs",
+  "dqm_dumps": 5,
+  "raw_files": 5,
+  "raw_bytes": 1009369536,
+  "raw_missing_size": 0
+ },
+ "24251218_134025": {
+  "fridge_run": 0,
+  "type": "Test runs",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 2090890883,
+  "raw_missing_size": 0
+ },
+ "24260314_093513": {
+  "fridge_run": 2,
+  "type": "Test runs",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 244886859,
+  "raw_missing_size": 0
+ },
+ "24260909_184345": {
+  "fridge_run": 7,
+  "type": "Test runs",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 372267202,
+  "raw_missing_size": 0
+ },
+ "24251215_140739": {
+  "fridge_run": 0,
+  "type": "Test runs",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 24171090,
+  "raw_missing_size": 0
+ },
+ "24260924_171037": {
+  "fridge_run": 7,
+  "type": "Test runs",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 69957652,
+  "raw_missing_size": 0
+ },
+ "24251113_120519": {
+  "fridge_run": 0,
+  "type": "Test runs",
+  "dqm_dumps": 8,
+  "raw_files": 8,
+  "raw_bytes": 197014849,
+  "raw_missing_size": 0
+ },
+ "24260416_191638": {
+  "fridge_run": 3,
+  "type": "Test runs",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 395910552,
+  "raw_missing_size": 0
+ },
+ "24260909_183421": {
+  "fridge_run": 7,
+  "type": "Test runs",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 204989493,
+  "raw_missing_size": 0
+ },
+ "24260909_184837": {
+  "fridge_run": 7,
+  "type": "Test runs",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 309422508,
+  "raw_missing_size": 0
+ },
+ "24260416_190831": {
+  "fridge_run": 3,
+  "type": "Test runs",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 424314766,
+  "raw_missing_size": 0
+ },
+ "24260416_191413": {
+  "fridge_run": 3,
+  "type": "Test runs",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 171808384,
+  "raw_missing_size": 0
+ },
+ "24211216_175444": {
+  "fridge_run": 0,
+  "type": "Test runs",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 1134452065,
+  "raw_missing_size": 0
+ },
+ "24260807_130428": {
+  "fridge_run": 6,
+  "type": "Normal TES Noise",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 33100099746,
+  "raw_missing_size": 0
+ },
+ "24260910_200903": {
+  "fridge_run": 7,
+  "type": "Normal TES Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 19680955043,
+  "raw_missing_size": 0
+ },
+ "24260923_152321": {
+  "fridge_run": 7,
+  "type": "Normal TES Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 1125151344,
+  "raw_missing_size": 0
+ },
+ "24260922_103355": {
+  "fridge_run": 7,
+  "type": "Normal TES Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 3677569908,
+  "raw_missing_size": 0
+ },
+ "24260910_202306": {
+  "fridge_run": 7,
+  "type": "Normal TES Noise",
+  "dqm_dumps": 5,
+  "raw_files": 5,
+  "raw_bytes": 20247118453,
+  "raw_missing_size": 0
+ },
+ "24260923_105221": {
+  "fridge_run": 7,
+  "type": "Normal TES Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 3040884367,
+  "raw_missing_size": 0
+ },
+ "24260922_124058": {
+  "fridge_run": 7,
+  "type": "Normal TES Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 3257453935,
+  "raw_missing_size": 0
+ },
+ "24260923_151441": {
+  "fridge_run": 7,
+  "type": "Normal TES Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 1252241353,
+  "raw_missing_size": 0
+ },
+ "24260709_153138": {
+  "fridge_run": 5,
+  "type": "Normal TES Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 156541059,
+  "raw_missing_size": 0
+ },
+ "24260605_145800": {
+  "fridge_run": 4,
+  "type": "Normal TES Noise",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 9646195664,
+  "raw_missing_size": 0
+ },
+ "24260922_115239": {
+  "fridge_run": 7,
+  "type": "Normal TES Noise",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 2858787019,
+  "raw_missing_size": 0
+ },
+ "24260710_114746": {
+  "fridge_run": 5,
+  "type": "Normal TES Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 896972445,
+  "raw_missing_size": 0
+ },
+ "24260908_121121": {
+  "fridge_run": 7,
+  "type": "Normal TES Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 287897978,
+  "raw_missing_size": 0
+ },
+ "24260302_222227": {
+  "fridge_run": 2,
+  "type": "Normal TES Noise",
+  "dqm_dumps": 5,
+  "raw_files": 5,
+  "raw_bytes": 12807202725,
+  "raw_missing_size": 0
+ },
+ "24260408_085842": {
+  "fridge_run": 3,
+  "type": "Normal TES Noise",
+  "dqm_dumps": 3,
+  "raw_files": 3,
+  "raw_bytes": 2797502391,
+  "raw_missing_size": 0
+ },
+ "24260710_104218": {
+  "fridge_run": 5,
+  "type": "Normal TES Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 964305942,
+  "raw_missing_size": 0
+ },
+ "24260302_184117": {
+  "fridge_run": 2,
+  "type": "Normal TES Noise",
+  "dqm_dumps": 5,
+  "raw_files": 5,
+  "raw_bytes": 15679760440,
+  "raw_missing_size": 0
+ },
+ "24260910_183749": {
+  "fridge_run": 7,
+  "type": "Superconducting TES Noise",
+  "dqm_dumps": 5,
+  "raw_files": 5,
+  "raw_bytes": 21020865488,
+  "raw_missing_size": 0
+ },
+ "24260910_182304": {
+  "fridge_run": 7,
+  "type": "Superconducting TES Noise",
+  "dqm_dumps": 3,
+  "raw_files": 3,
+  "raw_bytes": 26020960138,
+  "raw_missing_size": 0
+ },
+ "24260624_095516": {
+  "fridge_run": 4,
+  "type": "Superconducting TES Noise",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 9238518922,
+  "raw_missing_size": 0
+ },
+ "24260807_115816": {
+  "fridge_run": 6,
+  "type": "Superconducting TES Noise",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 35747260884,
+  "raw_missing_size": 0
+ },
+ "24260922_104925": {
+  "fridge_run": 7,
+  "type": "Superconducting TES Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 3803548970,
+  "raw_missing_size": 0
+ },
+ "24260809_062144": {
+  "fridge_run": 6,
+  "type": "Laser calibration",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 31796527317,
+  "raw_missing_size": 0
+ },
+ "24260625_060510": {
+  "fridge_run": 4,
+  "type": "Laser calibration",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 24377038508,
+  "raw_missing_size": 0
+ },
+ "24260916_152852": {
+  "fridge_run": 7,
+  "type": "Laser calibration",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 32510470533,
+  "raw_missing_size": 0
+ },
+ "24260918_084531": {
+  "fridge_run": 7,
+  "type": "Laser calibration",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 28937348556,
+  "raw_missing_size": 0
+ },
+ "24260712_164653": {
+  "fridge_run": 5,
+  "type": "Laser calibration",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 4259443846,
+  "raw_missing_size": 0
+ },
+ "24260814_092816": {
+  "fridge_run": 6,
+  "type": "Laser calibration",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 35267496432,
+  "raw_missing_size": 0
+ },
+ "24260905_223846": {
+  "fridge_run": 7,
+  "type": "Laser calibration",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 36173909553,
+  "raw_missing_size": 0
+ },
+ "24260721_111504": {
+  "fridge_run": 5,
+  "type": "Laser calibration",
+  "dqm_dumps": 3,
+  "raw_files": 3,
+  "raw_bytes": 23816456393,
+  "raw_missing_size": 0
+ },
+ "24260907_023231": {
+  "fridge_run": 7,
+  "type": "Laser calibration",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 36298261757,
+  "raw_missing_size": 0
+ },
+ "24260910_045515": {
+  "fridge_run": 7,
+  "type": "Laser calibration",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 35779103358,
+  "raw_missing_size": 0
+ },
+ "24260908_203330": {
+  "fridge_run": 7,
+  "type": "Laser calibration",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 36032418662,
+  "raw_missing_size": 0
+ },
+ "24260809_035039": {
+  "fridge_run": 6,
+  "type": "Laser calibration",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 31864289882,
+  "raw_missing_size": 0
+ },
+ "24260712_065455": {
+  "fridge_run": 5,
+  "type": "Laser calibration",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 4327897998,
+  "raw_missing_size": 0
+ },
+ "24260918_174225": {
+  "fridge_run": 7,
+  "type": "Laser calibration",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 35945647310,
+  "raw_missing_size": 0
+ },
+ "24260810_094550": {
+  "fridge_run": 6,
+  "type": "Low Background",
+  "dqm_dumps": 5,
+  "raw_files": 5,
+  "raw_bytes": 31432239657,
+  "raw_missing_size": 0
+ },
+ "24260620_140238": {
+  "fridge_run": 4,
+  "type": "Laser calibration",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 31695487171,
+  "raw_missing_size": 0
+ },
+ "24260807_191012": {
+  "fridge_run": 6,
+  "type": "Laser calibration",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 6002939928,
+  "raw_missing_size": 0
+ },
+ "24260728_213132": {
+  "fridge_run": 5,
+  "type": "Laser calibration",
+  "dqm_dumps": 4,
+  "raw_error": "'NoneType' object is not iterable"
+ },
+ "24260809_162848": {
+  "fridge_run": 6,
+  "type": "Laser calibration",
+  "dqm_dumps": 2,
+  "raw_error": "'NoneType' object is not iterable"
+ },
+ "24260720_210045": {
+  "fridge_run": 5,
+  "type": "Laser calibration",
+  "dqm_dumps": 3,
+  "raw_files": 3,
+  "raw_bytes": 27923192130,
+  "raw_missing_size": 0
+ },
+ "24260916_232802": {
+  "fridge_run": 7,
+  "type": "Laser calibration",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 845807436,
+  "raw_missing_size": 0
+ },
+ "24260720_204129": {
+  "fridge_run": 5,
+  "type": "Laser calibration",
+  "dqm_dumps": 3,
+  "raw_files": 3,
+  "raw_bytes": 26647679012,
+  "raw_missing_size": 0
+ },
+ "24260614_070427": {
+  "fridge_run": 4,
+  "type": "Cf Neutron Calibration",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 1604798726,
+  "raw_missing_size": 0
+ },
+ "24260614_180147": {
+  "fridge_run": 4,
+  "type": "Cf Neutron Calibration",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 1608364388,
+  "raw_missing_size": 0
+ },
+ "24260417_224433": {
+  "fridge_run": 3,
+  "type": "Cf Neutron Calibration",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 1710184126,
+  "raw_missing_size": 0
+ },
+ "24260912_014029": {
+  "fridge_run": 7,
+  "type": "Cf Neutron Calibration",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 2728496558,
+  "raw_missing_size": 0
+ },
+ "24260614_142302": {
+  "fridge_run": 4,
+  "type": "Cf Neutron Calibration",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 1606440144,
+  "raw_missing_size": 0
+ },
+ "24260912_014950": {
+  "fridge_run": 7,
+  "type": "Cf Neutron Calibration",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 649682951,
+  "raw_missing_size": 0
+ },
+ "24260420_061543": {
+  "fridge_run": 3,
+  "type": "Cf Neutron Calibration",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 339238232,
+  "raw_missing_size": 0
+ },
+ "24260420_040929": {
+  "fridge_run": 3,
+  "type": "Cf Neutron Calibration",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 351404380,
+  "raw_missing_size": 0
+ },
+ "24260419_225240": {
+  "fridge_run": 3,
+  "type": "Cf Neutron Calibration",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 239681650,
+  "raw_missing_size": 0
+ },
+ "24260420_020315": {
+  "fridge_run": 3,
+  "type": "Cf Neutron Calibration",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 363469415,
+  "raw_missing_size": 0
+ },
+ "24260911_183606": {
+  "fridge_run": 7,
+  "type": "Cf Neutron Calibration",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 84455521,
+  "raw_missing_size": 0
+ },
+ "24260420_083954": {
+  "fridge_run": 3,
+  "type": "Cf Neutron Calibration",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 390151524,
+  "raw_missing_size": 0
+ },
+ "24260420_090103": {
+  "fridge_run": 3,
+  "type": "Cf Neutron Calibration",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 242191527,
+  "raw_missing_size": 0
+ },
+ "24260420_082159": {
+  "fridge_run": 3,
+  "type": "Cf Neutron Calibration",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 123304377,
+  "raw_missing_size": 0
+ },
+ "24260913_122359": {
+  "fridge_run": 7,
+  "type": "Cf Neutron Calibration",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 874440033,
+  "raw_missing_size": 0
+ },
+ "24260913_014421": {
+  "fridge_run": 7,
+  "type": "Cf Neutron Calibration",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 506382262,
+  "raw_missing_size": 0
+ },
+ "24260913_035747": {
+  "fridge_run": 7,
+  "type": "Cf Neutron Calibration",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 563031528,
+  "raw_missing_size": 0
+ },
+ "24260912_181724": {
+  "fridge_run": 7,
+  "type": "Cf Neutron Calibration",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 9084162306,
+  "raw_missing_size": 0
+ },
+ "24260913_034804": {
+  "fridge_run": 7,
+  "type": "Cf Neutron Calibration",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 861802793,
+  "raw_missing_size": 0
+ },
+ "24260913_014718": {
+  "fridge_run": 7,
+  "type": "Cf Neutron Calibration",
+  "dqm_dumps": 1,
+  "raw_error": "'NoneType' object is not iterable"
+ },
+ "24260420_092949": {
+  "fridge_run": 3,
+  "type": "Cf Neutron Calibration",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 983491959,
+  "raw_missing_size": 0
+ },
+ "24260913_033650": {
+  "fridge_run": 7,
+  "type": "Cf Neutron Calibration",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 4301533741,
+  "raw_missing_size": 0
+ },
+ "24260913_082249": {
+  "fridge_run": 7,
+  "type": "Cf Neutron Calibration",
+  "dqm_dumps": 3,
+  "raw_files": 3,
+  "raw_bytes": 7718520559,
+  "raw_missing_size": 0
+ },
+ "24260619_130157": {
+  "fridge_run": 4,
+  "type": "Cf Neutron Calibration",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 2362170900,
+  "raw_missing_size": 0
+ },
+ "24260913_013834": {
+  "fridge_run": 7,
+  "type": "Cf Neutron Calibration",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 1241370479,
+  "raw_missing_size": 0
+ },
+ "24260913_013055": {
+  "fridge_run": 7,
+  "type": "Cf Neutron Calibration",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 1913746110,
+  "raw_missing_size": 0
+ },
+ "24260302_211128": {
+  "fridge_run": 2,
+  "type": "Superconducting TES Noise",
+  "dqm_dumps": 5,
+  "raw_files": 5,
+  "raw_bytes": 14627089522,
+  "raw_missing_size": 0
+ },
+ "24260407_144119": {
+  "fridge_run": 3,
+  "type": "Superconducting TES Noise",
+  "dqm_dumps": 3,
+  "raw_files": 3,
+  "raw_bytes": 3285921690,
+  "raw_missing_size": 0
+ },
+ "24260710_115516": {
+  "fridge_run": 5,
+  "type": "Superconducting TES Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 922914966,
+  "raw_missing_size": 0
+ },
+ "24260302_170339": {
+  "fridge_run": 2,
+  "type": "Superconducting TES Noise",
+  "dqm_dumps": 5,
+  "raw_files": 5,
+  "raw_bytes": 17047966212,
+  "raw_missing_size": 0
+ },
+ "24260707_142512": {
+  "fridge_run": 5,
+  "type": "Superconducting TES Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 2918843681,
+  "raw_missing_size": 0
+ },
+ "24260624_103028": {
+  "fridge_run": 4,
+  "type": "Superconducting TES Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 2728568397,
+  "raw_missing_size": 0
+ },
+ "24260707_144742": {
+  "fridge_run": 5,
+  "type": "Superconducting TES Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 2732957542,
+  "raw_missing_size": 0
+ },
+ "24260407_130655": {
+  "fridge_run": 3,
+  "type": "Superconducting TES Noise",
+  "dqm_dumps": 3,
+  "raw_files": 3,
+  "raw_bytes": 2675059985,
+  "raw_missing_size": 0
+ },
+ "24260407_142504": {
+  "fridge_run": 3,
+  "type": "Superconducting TES Noise",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 3445897826,
+  "raw_missing_size": 0
+ },
+ "24260407_124014": {
+  "fridge_run": 3,
+  "type": "Superconducting TES Noise",
+  "dqm_dumps": 3,
+  "raw_files": 3,
+  "raw_bytes": 2529403250,
+  "raw_missing_size": 0
+ },
+ "24260911_095117": {
+  "fridge_run": 7,
+  "type": "Superconducting TES Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 1850925340,
+  "raw_missing_size": 0
+ },
+ "24260624_102111": {
+  "fridge_run": 4,
+  "type": "Superconducting TES Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 3643437204,
+  "raw_missing_size": 0
+ },
+ "24260707_141217": {
+  "fridge_run": 5,
+  "type": "Superconducting TES Noise",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 2843272526,
+  "raw_missing_size": 0
+ },
+ "24260628_030324": {
+  "fridge_run": 4,
+  "type": "Random Triggers",
+  "dqm_dumps": 3,
+  "raw_files": 3,
+  "raw_bytes": 11031346265,
+  "raw_missing_size": 0
+ },
+ "24260627_140533": {
+  "fridge_run": 4,
+  "type": "Random Triggers",
+  "dqm_dumps": 3,
+  "raw_files": 3,
+  "raw_bytes": 11058236720,
+  "raw_missing_size": 0
+ },
+ "24260627_112901": {
+  "fridge_run": 4,
+  "type": "Random Triggers",
+  "dqm_dumps": 3,
+  "raw_files": 3,
+  "raw_bytes": 11087806791,
+  "raw_missing_size": 0
+ },
+ "24260628_192955": {
+  "fridge_run": 4,
+  "type": "Random Triggers",
+  "dqm_dumps": 3,
+  "raw_files": 3,
+  "raw_bytes": 10981579369,
+  "raw_missing_size": 0
+ },
+ "24260627_225603": {
+  "fridge_run": 4,
+  "type": "Random Triggers",
+  "dqm_dumps": 3,
+  "raw_files": 3,
+  "raw_bytes": 10966863278,
+  "raw_missing_size": 0
+ },
+ "24260628_201630": {
+  "fridge_run": 4,
+  "type": "Random Triggers",
+  "dqm_dumps": 3,
+  "raw_files": 3,
+  "raw_bytes": 10883507397,
+  "raw_missing_size": 0
+ },
+ "24250924_135211": {
+  "fridge_run": 0,
+  "type": "Random Triggers",
+  "dqm_dumps": 6,
+  "raw_files": 6,
+  "raw_bytes": 246562673,
+  "raw_missing_size": 0
+ },
+ "24260628_132916": {
+  "fridge_run": 4,
+  "type": "Random Triggers",
+  "dqm_dumps": 3,
+  "raw_files": 3,
+  "raw_bytes": 10964150041,
+  "raw_missing_size": 0
+ },
+ "24260628_154331": {
+  "fridge_run": 4,
+  "type": "Random Triggers",
+  "dqm_dumps": 3,
+  "raw_files": 3,
+  "raw_bytes": 10915766030,
+  "raw_missing_size": 0
+ },
+ "24260609_134052": {
+  "fridge_run": 4,
+  "type": "Random Triggers",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 7199257643,
+  "raw_missing_size": 0
+ },
+ "24260628_142349": {
+  "fridge_run": 4,
+  "type": "Random Triggers",
+  "dqm_dumps": 3,
+  "raw_files": 3,
+  "raw_bytes": 10931893758,
+  "raw_missing_size": 0
+ },
+ "24260628_105508": {
+  "fridge_run": 4,
+  "type": "Random Triggers",
+  "dqm_dumps": 3,
+  "raw_error": "'NoneType' object is not iterable"
+ },
+ "24260609_201645": {
+  "fridge_run": 4,
+  "type": "Random Triggers",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 9439875231,
+  "raw_missing_size": 0
+ },
+ "24260330_081811": {
+  "fridge_run": 3,
+  "type": "Random Triggers",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 7907236232,
+  "raw_missing_size": 0
+ },
+ "24260221_115138": {
+  "fridge_run": 2,
+  "type": "Random Triggers",
+  "dqm_dumps": 3,
+  "raw_files": 3,
+  "raw_bytes": 2352868212,
+  "raw_missing_size": 0
+ },
+ "24250625_133206": {
+  "fridge_run": 0,
+  "type": "Random Triggers",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 297452660,
+  "raw_missing_size": 0
+ },
+ "24250630_152016": {
+  "fridge_run": 0,
+  "type": "Random Triggers",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 42765031,
+  "raw_missing_size": 0
+ },
+ "24250625_131220": {
+  "fridge_run": 0,
+  "type": "Random Triggers",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 129924684,
+  "raw_missing_size": 0
+ },
+ "24260509_165511": {
+  "fridge_run": 3,
+  "type": "Random Triggers",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 26119526,
+  "raw_missing_size": 0
+ },
+ "24250924_150223": {
+  "fridge_run": 0,
+  "type": "Random Triggers",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 65921148,
+  "raw_missing_size": 0
+ },
+ "24250625_131615": {
+  "fridge_run": 0,
+  "type": "Random Triggers",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 138528913,
+  "raw_missing_size": 0
+ },
+ "24250924_115357": {
+  "fridge_run": 0,
+  "type": "Random Triggers",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 66195397,
+  "raw_missing_size": 0
+ },
+ "24260718_182505": {
+  "fridge_run": 5,
+  "type": "Random Triggers",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 3045661778,
+  "raw_missing_size": 0
+ },
+ "24260717_191317": {
+  "fridge_run": 5,
+  "type": "Random Triggers",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 6069685171,
+  "raw_missing_size": 0
+ },
+ "24260512_094752": {
+  "fridge_run": 3,
+  "type": "Random Triggers",
+  "dqm_dumps": 2,
+  "raw_files": 2,
+  "raw_bytes": 459976254,
+  "raw_missing_size": 0
+ },
+ "24260307_090154": {
+  "fridge_run": 2,
+  "type": "60 Co Calibration",
+  "dqm_dumps": 1,
+  "raw_files": 1,
+  "raw_bytes": 89525285,
+  "raw_missing_size": 0
+ },
+ "24260306_234655": {
+  "fridge_run": 2,
+  "type": "60 Co Calibration",
+  "dqm_dumps": 1,
+  "raw_error": "'NoneType' object is not iterable"
+ },
+ "24260612_213824": {
+  "fridge_run": 4,
+  "type": "Cf Neutron Calibration",
+  "dqm_dumps": 4,
+  "raw_files": 4,
+  "raw_bytes": 20403765353,
+  "raw_missing_size": 0
+ },
+ "24260228_140611": {
+  "fridge_run": 2,
+  "type": "Transition Noise",
+  "dqm_dumps": 0,
+  "raw_error": "'NoneType' object is not iterable"
+ },
+ "24260220_215558": {
+  "fridge_run": 2,
+  "type": "60 Co Calibration",
+  "dqm_dumps": 3,
+  "raw_files": 3,
+  "raw_bytes": 2005363878,
+  "raw_missing_size": 0
+ },
+ "24251016_135632": {
+  "fridge_run": 0,
+  "type": "Test runs",
+  "dqm_dumps": 1,
+  "raw_error": "'NoneType' object is not iterable"
+ },
+ "24250619_175716": {
+  "fridge_run": 0,
+  "type": "Test runs",
+  "dqm_dumps": 1,
+  "raw_error": "'NoneType' object is not iterable"
+ }
+}
