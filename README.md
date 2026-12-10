@@ -1,5 +1,10 @@
 # ACCESS_CDMS_DQM_2026
 
+> **The working copy has moved** to
+> [supercdms/DAQ/dqm-testsite-deployment](https://gitlab.com/supercdms/DAQ/dqm-testsite-deployment) on GitLab,
+> under `ACCESS-allocation-requests/ACCESS_CDMS_DQM_2026/`. Its top-level README also links Andrea Zonca's previous
+> Jetstream deployment. This repository is kept as the record of the original draft.
+
 ACCESS / Jetstream2 allocation request for reproducible DQM, DAQ and processing test and development
 environments, with supporting design notes and the data analysis behind the request.
 
